@@ -1,6 +1,6 @@
 # Notely – Screenshots & Evidence
 
-This folder contains screenshots captured during the development, deployment, and testing of the Notely AWS Serverless Notes Application.
+This folder contains screenshots captured during the development, AWS configuration, deployment, and testing of the Notely Serverless Notes Application.
 
 ## Application Screenshots
 
@@ -9,8 +9,8 @@ Shows the Notely application's frontend login interface.
 
 ![Website Login](website-login.png)
 
-### 2. Amazon Cognito Login
-Shows the Amazon Cognito Hosted UI authentication page.
+### 2. Amazon Cognito Hosted UI
+Shows the Cognito Hosted UI login page used for user authentication.
 
 ![Cognito Login](cognito-login.png)
 
@@ -31,38 +31,52 @@ Shows the CloudFront distribution used to deliver the frontend securely.
 
 ![CloudFront Distribution](cloudfront-distribution.png)
 
-### 6. Amazon API Gateway
+## Amazon Cognito Configuration
+
+### 6. Cognito App Client
+Shows the Cognito User Pool App Client configuration used by the application.
+
+![Cognito App Client](cognito-app-client.png)
+
+### 7. Cognito Domain
+Shows the Cognito domain configuration used for the Hosted UI authentication flow.
+
+![Cognito Domain](cognito-domain.png)
+
+## Backend Configuration
+
+### 8. Amazon API Gateway
 Shows the REST API configuration for the Notely backend.
 
 ![API Gateway](api-gateway.png)
 
-### 7. AWS Lambda
-Shows the Python-based `note` Lambda function.
+### 9. API Gateway Authorization
+Shows the Cognito Authorizer configuration used to protect API endpoints.
+
+![API Gateway Authorization](api-gateway-authorization.png)
+
+### 10. AWS Lambda
+Shows the Python-based `note` Lambda function responsible for backend operations.
 
 ![Lambda Function](lambda-function.png)
 
-### 8. Amazon DynamoDB
-Shows the `notes` table configuration and database structure.
+### 11. Amazon DynamoDB
+Shows the `notes` table configuration and its key structure.
 
 ![DynamoDB Table](dynamodb-table.png)
 
-## Monitoring Screenshots
+## Monitoring and Observability
 
-### 9. Amazon CloudWatch Logs
-Shows application execution logs for monitoring and troubleshooting.
+### 12. Amazon CloudWatch Logs
+Shows application execution logs used for monitoring and troubleshooting.
 
 ![CloudWatch Logs](cloudwatch-logs.png)
 
-### 10. AWS X-Ray Service Map
-Shows the service map and interactions between application components.
+### 13. AWS X-Ray Service Map
+Shows the service map visualizing interactions between the application components.
 
 ![X-Ray Service Map](xray-service-map.png)
 
-### 11. AWS X-Ray Latency Metrics
-Shows request latency and monitoring metrics.
-
-![X-Ray Latency Metrics](xray-latency-metrics.png)
-
 ---
 
-**Note:** These screenshots serve as visual evidence of the application's implementation, AWS configuration, deployment, and testing.
+**Note:** These screenshots provide visual evidence of the application's AWS architecture, configuration, deployment, and monitoring.
